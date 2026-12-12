@@ -77,7 +77,7 @@
             display: block;
         }
         .glass-nav {
-            background: rgba(255, 255, 255, 0.94);
+            background: rgba(255, 255, 255, 0.96);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
         }
@@ -104,7 +104,6 @@
             opacity: 1;
             transform: translateY(0);
         }
-        /* Custom scrollbar */
         ::-webkit-scrollbar { width: 8px; }
         ::-webkit-scrollbar-track { background: #FDF4F9; }
         ::-webkit-scrollbar-thumb { background: #C06C9B; border-radius: 999px; }
@@ -133,29 +132,10 @@
     <header class="sticky top-0 z-40 glass-nav border-b border-pink-100/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
-                <!-- Brand Logo -->
+                <!-- Brand Logo (Uses your uploaded logo (2).jpg) -->
                 <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="Gynaefied Home">
                     <div id="header-logo-wrapper" class="flex items-center gap-3">
-                        <!-- Custom Image Slot (Loads logo.jpg if uploaded to root or via Admin Panel) -->
-                        <img id="nav-custom-logo" src="logo.jpg" alt="Gynaefied Logo" class="hidden h-14 w-auto object-contain rounded-lg" onload="this.classList.remove('hidden'); document.getElementById('nav-svg-logo').classList.add('hidden');" onerror="this.remove();">
-                        
-                        <!-- Authentic Gynaefied Vector Recreation -->
-                        <div id="nav-svg-logo" class="flex items-center gap-2.5">
-                            <svg class="w-12 h-12 shrink-0" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gynaefied Emblem">
-                                <!-- Dotted Concentric Halo -->
-                                <circle cx="60" cy="56" r="48" stroke="#9B6BB3" stroke-width="2.5" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>
-                                <circle cx="60" cy="56" r="41" stroke="#A61165" stroke-width="2.2" stroke-dasharray="1.5 5" stroke-linecap="round"/>
-                                <circle cx="60" cy="56" r="34" stroke="#D81B7A" stroke-width="1.8" stroke-dasharray="1.5 4.8" stroke-linecap="round"/>
-                                <!-- Expectant Woman Silhouette -->
-                                <path d="M56 27C62 27 67 31 67 37C67 41 64 44 62 46C65 49 69 54 69 61C69 67 66 71 66 76C66 82 70 87 70 92C70 96 66 99 60 99C53 99 49 94 49 88C49 82 53 78 53 72C53 66 47 62 47 54C47 47 52 43 53 39C50 38 48 35 49 31C50 28 53 27 56 27Z" stroke="#D81B7A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <!-- Tulip / Floral Motif -->
-                                <path d="M56 89C56 83 60 79 62 79C64 79 66 83 65 89C64 93 61 95 60 95C59 95 56 93 56 89Z" fill="#A61165"/>
-                            </svg>
-                            <div class="flex flex-col leading-none">
-                                <span class="font-sans font-bold text-2xl tracking-tight text-gynae-magenta">Gynae<span class="text-gynae-pink">fied</span></span>
-                                <span class="text-[9.5px] font-semibold tracking-[0.14em] text-gynae-purple uppercase mt-1">Innovative Approach to Women's Health</span>
-                            </div>
-                        </div>
+                        <img id="nav-custom-logo" src="logo%20(2).jpg" alt="Gynaefied – Innovative Approach to Women's Health" class="h-14 sm:h-16 w-auto object-contain rounded-lg">
                     </div>
                 </a>
 
@@ -261,17 +241,15 @@
                     </div>
                 </div>
 
-                <!-- Right Hero Portrait Card -->
+                <!-- Right Hero Portrait Card (Uses your uploaded 240792.jpg) -->
                 <div class="lg:col-span-5">
                     <div class="relative mx-auto max-w-md">
                         <div class="absolute -inset-3 rounded-[2rem] brand-gradient opacity-15 blur-xl"></div>
                         <div class="relative bg-white p-3 rounded-[2rem] shadow-luxury border border-pink-100">
                             <div class="aspect-[4/5] rounded-[1.5rem] overflow-hidden bg-gynae-blush relative">
                                 <img id="hero-portrait-img"
-                                     src="hero.jpg"
-                                     data-fallback="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=85"
-                                     onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
-                                     alt="Gynaefied Women's Healthcare Specialist"
+                                     src="240792.jpg"
+                                     alt="Dr Sekhaolelo NJT – Gynaefied Women's Healthcare Specialist"
                                      class="w-full h-full object-cover object-top">
                                 <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-gynae-dark/85 via-gynae-dark/40 to-transparent p-6 text-white">
                                     <p class="text-xs uppercase tracking-widest text-pink-200 font-semibold">Gynaefied Practice</p>
@@ -315,15 +293,13 @@
                     </div>
                 </div>
 
-                <!-- Team / Practice Gallery Showcase (Supports uploaded genuine photos) -->
+                <!-- Team / Practice Photos (Uses your uploaded 240790.jpg and 240850.jpg) -->
                 <div class="lg:col-span-6">
                     <div class="grid grid-cols-2 gap-4">
                         <div class="space-y-4">
                             <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-blush">
                                 <img id="gallery-img-1"
-                                     src="team.jpg"
-                                     data-fallback="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=80"
-                                     onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
+                                     src="240790.jpg"
                                      alt="Gynaefied Care Team"
                                      class="w-full h-full object-cover object-top">
                             </div>
@@ -331,10 +307,8 @@
                         <div class="space-y-4 pt-6">
                             <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-lilac">
                                 <img id="gallery-img-2"
-                                     src="gallery1.jpg"
-                                     data-fallback="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=700&q=80"
-                                     onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
-                                     alt="Maternal & Women's Wellness"
+                                     src="240850.jpg"
+                                     alt="Gynaefied Practice Team & Patients"
                                      class="w-full h-full object-cover object-top">
                             </div>
                         </div>
@@ -342,15 +316,13 @@
                 </div>
             </div>
 
-            <!-- Meet the Doctor Profile Card -->
+            <!-- Meet the Doctor Profile Card (Uses your uploaded 240791.jpg) -->
             <div id="doctor" class="scroll-mt-28 rounded-[2rem] bg-gradient-to-br from-gynae-blush via-white to-gynae-lilac border border-pink-200/70 p-6 sm:p-10 lg:p-12 shadow-luxury fade-up">
                 <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                     <div class="lg:col-span-5">
                         <div class="relative rounded-2xl overflow-hidden shadow-lg border-4 border-white aspect-[4/5] bg-pink-50">
                             <img id="doctor-profile-img"
-                                 src="doctor.jpg"
-                                 data-fallback="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=85"
-                                 onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
+                                 src="240791.jpg"
                                  alt="Dr Sekhaolelo NJT – Obstetrician & Gynaecologist"
                                  class="w-full h-full object-cover object-top">
                         </div>
@@ -379,7 +351,6 @@
                             </p>
                         </div>
 
-                        <!-- Official Practice Qualifications / Scope Block -->
                         <div class="bg-white/90 rounded-2xl p-5 border border-purple-100">
                             <h3 class="font-serif text-lg font-bold text-gynae-purple mb-2">Clinical Registration &amp; Practice Scope</h3>
                             <ul id="doctor-qualifications-list" class="text-sm text-gray-600 space-y-1.5">
@@ -409,6 +380,28 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Practice Gallery Showcase (Displays all your uploaded practice photos cleanly) -->
+            <div class="space-y-6 fade-up">
+                <div class="text-center max-w-2xl mx-auto">
+                    <span class="text-xs font-bold uppercase tracking-[0.18em] text-gynae-pink">Inside Gynaefied</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gynae-dark mt-1">Our Practice &amp; Care Team</h2>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+                    <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-blush">
+                        <img src="240788.jpg" alt="Gynaefied Practice Portrait" class="w-full h-full object-cover object-top hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-blush">
+                        <img src="240789.jpg" alt="Gynaefied Patient Information" class="w-full h-full object-cover object-top hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-lilac">
+                        <img src="240794.jpg" alt="Gynaefied Team Member" class="w-full h-full object-cover object-top hover:scale-105 transition duration-500">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-lilac">
+                        <img src="240851.jpg" alt="Gynaefied Women's Healthcare" class="w-full h-full object-cover object-top hover:scale-105 transition duration-500">
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -423,7 +416,7 @@
                 </p>
             </div>
 
-            <!-- Services Grid (Populated cleanly by JS with all 11 required services) -->
+            <!-- Services Grid -->
             <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
 
             <!-- Medical Disclaimer Banner -->
@@ -772,7 +765,7 @@
         </div>
     </section>
 
-    <!-- 8. PATIENT EXPERIENCE (FAQs, Preparation, Antenatal Info, Articles, Notices & Privacy) -->
+    <!-- 8. PATIENT EXPERIENCE -->
     <section id="patient-experience" class="scroll-mt-24 py-16 lg:py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-12 fade-up">
@@ -951,20 +944,12 @@
     <footer class="bg-gynae-dark text-white pt-16 pb-10 border-t border-gynae-purple">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
-                <!-- Brand Column -->
+                <!-- Brand Column (Includes your official logo (2).jpg) -->
                 <div class="lg:col-span-4 space-y-4">
-                    <div class="flex items-center gap-3">
-                        <svg class="w-11 h-11 shrink-0" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <circle cx="60" cy="56" r="48" stroke="#D8B4FE" stroke-width="2.5" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>
-                            <circle cx="60" cy="56" r="41" stroke="#F472B6" stroke-width="2.2" stroke-dasharray="1.5 5" stroke-linecap="round"/>
-                            <path d="M56 27C62 27 67 31 67 37C67 41 64 44 62 46C65 49 69 54 69 61C69 67 66 71 66 76C66 82 70 87 70 92C70 96 66 99 60 99C53 99 49 94 49 88C49 82 53 78 53 72C53 66 47 62 47 54C47 47 52 43 53 39C50 38 48 35 49 31C50 28 53 27 56 27Z" stroke="#F472B6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M56 89C56 83 60 79 62 79C64 79 66 83 65 89C64 93 61 95 60 95C59 95 56 93 56 89Z" fill="#D81B7A"/>
-                        </svg>
-                        <div>
-                            <p class="font-sans font-bold text-2xl tracking-tight text-white">Gynae<span class="text-gynae-rose">fied</span></p>
-                            <p class="text-[10px] tracking-[0.14em] uppercase text-pink-200">Innovative Approach to Women's Health</p>
-                        </div>
+                    <div class="bg-white inline-block p-2.5 rounded-xl">
+                        <img src="logo%20(2).jpg" alt="Gynaefied – Innovative Approach to Women's Health" class="h-14 w-auto object-contain">
                     </div>
+                    <p class="text-xs tracking-[0.14em] uppercase text-pink-200 font-semibold">Innovative Approach to Women's Health</p>
                     <p class="text-sm text-white/75 leading-relaxed">
                         Led by <strong>Dr Sekhaolelo NJT</strong>, Obstetrician &amp; Gynaecologist (Professional Registration Number: 1187899). Dedicated to compassionate, private women's healthcare.
                     </p>
@@ -1006,13 +991,12 @@
                 </div>
             </div>
 
-            <!-- Bottom Legal & Practice Admin Bar -->
+            <!-- Bottom Legal Bar -->
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
                 <p>&copy; <span id="current-year">2026</span> GYNAEFIED – Innovative Approach to Women's Health. All rights reserved.</p>
                 <div class="flex flex-wrap items-center gap-4">
                     <button type="button" onclick="openLegalModal('privacy')" class="hover:text-white underline">Privacy Policy</button>
                     <button type="button" onclick="openLegalModal('terms')" class="hover:text-white underline">Terms &amp; Conditions</button>
-                    <button type="button" onclick="openAdminModal()" class="text-pink-300/80 hover:text-pink-200 underline">Practice Admin</button>
                 </div>
             </div>
         </div>
@@ -1050,53 +1034,8 @@
         </div>
     </div>
 
-    <!-- PRACTICE ADMINISTRATOR PHOTO & PROFILE UPDATER MODAL -->
-    <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-gynae-dark/75 backdrop-blur-sm" role="dialog" aria-modal="true">
-        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-pink-200 relative max-h-[90vh] overflow-y-auto">
-            <button type="button" onclick="closeAdminModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gynae-blush text-gynae-magenta flex items-center justify-center hover:bg-pink-100 transition" aria-label="Close admin panel">✕</button>
-            <span class="text-xs font-bold uppercase tracking-widest text-gynae-pink">Practice Administrator</span>
-            <h3 class="font-serif text-3xl font-bold text-gynae-dark mt-1">Update Practice Photos &amp; Profile</h3>
-            <p class="text-xs text-gray-600 mt-1">
-                Upload genuine practice photographs (logo, Dr Sekhaolelo's portraits, or clinic photos) to preview them live on the website, or place files named <code>logo.jpg</code>, <code>hero.jpg</code>, <code>doctor.jpg</code>, <code>team.jpg</code>, and <code>gallery1.jpg</code> in your website folder.
-            </p>
-
-            <div class="mt-6 grid sm:grid-cols-2 gap-4">
-                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
-                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Official Logo Image</label>
-                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'logo')" class="text-xs w-full">
-                </div>
-                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
-                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Hero Section Portrait</label>
-                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'hero')" class="text-xs w-full">
-                </div>
-                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
-                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Doctor Profile Photograph</label>
-                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'doctor')" class="text-xs w-full">
-                </div>
-                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
-                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Practice Team Photo 1</label>
-                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'team')" class="text-xs w-full">
-                </div>
-                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40 sm:col-span-2">
-                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Practice Team / Wellness Photo 2</label>
-                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'gallery1')" class="text-xs w-full">
-                </div>
-            </div>
-
-            <div class="mt-6 flex flex-wrap justify-between gap-3 pt-4 border-t border-gray-100">
-                <button type="button" onclick="resetAdminMedia()" class="px-4 py-2.5 rounded-xl border border-rose-200 text-rose-700 text-xs font-semibold hover:bg-rose-50 transition">
-                    Reset Uploaded Previews
-                </button>
-                <button type="button" onclick="closeAdminModal()" class="brand-gradient text-white px-6 py-2.5 rounded-xl text-xs font-semibold shadow">
-                    Done
-                </button>
-            </div>
-        </div>
-    </div>
-
     <!-- APPLICATION JAVASCRIPT -->
     <script>
-        // 1. Complete Medical Services Data (All 11 Required Services)
         const MEDICAL_SERVICES = [
             {
                 name: "Contraception",
@@ -1213,7 +1152,6 @@
             selectServiceForBooking(activeModalService);
         });
 
-        // Pre-fill Booking Form Helpers
         function selectServiceForBooking(serviceName) {
             const select = document.getElementById('preferred-service');
             select.value = serviceName;
@@ -1271,7 +1209,7 @@
             dateInput.setAttribute('min', today);
         }
 
-        // Appointment Form Submission (Pending Practice Approval State)
+        // Appointment Form Submission
         const appointmentForm = document.getElementById('appointment-form');
         appointmentForm.addEventListener('submit', (e) => {
             e.preventDefault();
@@ -1304,7 +1242,7 @@
             document.getElementById('booking-confirmation').classList.remove('hidden');
         });
 
-        // Direct WhatsApp Booking Button from Form
+        // Direct WhatsApp Booking Button
         document.getElementById('whatsapp-booking-btn').addEventListener('click', () => {
             const name = document.getElementById('patient-name').value.trim() || 'Patient';
             const branch = document.getElementById('preferred-branch').value || 'Not yet selected';
@@ -1327,7 +1265,7 @@
             appointmentForm.classList.remove('hidden');
         }
 
-        // Legal Modal (Privacy Policy & Terms)
+        // Legal Modal
         function openLegalModal(type) {
             const titleEl = document.getElementById('legal-modal-title');
             const bodyEl = document.getElementById('legal-modal-body');
@@ -1355,78 +1293,6 @@
             modal.classList.remove('flex');
         }
 
-        // Practice Admin Photo Uploader (Persists in localStorage for easy updates)
-        function openAdminModal() {
-            const modal = document.getElementById('admin-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
-        }
-        function closeAdminModal() {
-            const modal = document.getElementById('admin-modal');
-            modal.classList.add('hidden');
-            modal.classList.remove('flex');
-        }
-
-        function applySavedAdminImages() {
-            const map = {
-                logo: () => {
-                    const data = localStorage.getItem('gynae_img_logo');
-                    if (data) {
-                        const wrapper = document.getElementById('header-logo-wrapper');
-                        wrapper.innerHTML = `<img src="${data}" alt="Gynaefied Logo" class="h-14 w-auto object-contain rounded-lg">`;
-                    }
-                },
-                hero: () => {
-                    const data = localStorage.getItem('gynae_img_hero');
-                    if (data) document.getElementById('hero-portrait-img').src = data;
-                },
-                doctor: () => {
-                    const data = localStorage.getItem('gynae_img_doctor');
-                    if (data) document.getElementById('doctor-profile-img').src = data;
-                },
-                team: () => {
-                    const data = localStorage.getItem('gynae_img_team');
-                    if (data) document.getElementById('gallery-img-1').src = data;
-                },
-                gallery1: () => {
-                    const data = localStorage.getItem('gynae_img_gallery1');
-                    if (data) document.getElementById('gallery-img-2').src = data;
-                }
-            };
-            Object.values(map).forEach(fn => fn());
-        }
-
-        function handleAdminImageUpload(event, slot) {
-            const file = event.target.files[0];
-            if (!file) return;
-            const reader = new FileReader();
-            reader.onload = function(e) {
-                try {
-                    localStorage.setItem('gynae_img_' + slot, e.target.result);
-                } catch (err) {
-                    console.warn('Storage quota exceeded; applying live session preview only.');
-                }
-                if (slot === 'logo') {
-                    document.getElementById('header-logo-wrapper').innerHTML = `<img src="${e.target.result}" alt="Gynaefied Logo" class="h-14 w-auto object-contain rounded-lg">`;
-                } else if (slot === 'hero') {
-                    document.getElementById('hero-portrait-img').src = e.target.result;
-                } else if (slot === 'doctor') {
-                    document.getElementById('doctor-profile-img').src = e.target.result;
-                } else if (slot === 'team') {
-                    document.getElementById('gallery-img-1').src = e.target.result;
-                } else if (slot === 'gallery1') {
-                    document.getElementById('gallery-img-2').src = e.target.result;
-                }
-            };
-            reader.readAsDataURL(file);
-        }
-
-        function resetAdminMedia() {
-            ['logo', 'hero', 'doctor', 'team', 'gallery1'].forEach(k => localStorage.removeItem('gynae_img_' + k));
-            location.reload();
-        }
-        applySavedAdminImages();
-
         // Mobile Menu Toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -1448,23 +1314,18 @@
         }, { threshold: 0.12 });
         document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 
-        // Close modals on Escape key
         window.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 closeServiceModal();
                 closeLegalModal();
-                closeAdminModal();
             }
         });
     </script>
 
-    <!-- THREE.JS PARTICLE SWARM HERO ANIMATION (Adapted to Gynaefied Magenta & Lavender Palette) -->
+    <!-- THREE.JS PARTICLE SWARM HERO ANIMATION -->
     <script type="module">
         import * as THREE from 'three';
         import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
-        import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
-        import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
-        import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
         import { GPUComputationRenderer } from 'three/addons/misc/GPUComputationRenderer.js';
 
         const container = document.getElementById('hero-canvas-container');
