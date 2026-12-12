@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GYNAEFIED | Dr Sekhaolelo NJT – Innovative Approach to Women's Health</title>
+    <meta name="description" content="GYNAEFIED – Innovative Approach to Women's Health, led by Dr Sekhaolelo NJT, Obstetrician & Gynaecologist (Reg: 1187899). Compassionate women's healthcare in Mokopane, Modimolle, Lephalale & Thabazimbi.">
+    <meta name="keywords" content="Gynaefied, Dr Sekhaolelo NJT, Obstetrician, Gynaecologist, Women's Health, Mokopane, Modimolle, Lephalale, Thabazimbi, Antenatal Care, Pap Smears">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gynae: {
+                            magenta: '#A61165',
+                            pink: '#D81B7A',
+                            rose: '#F472B6',
+                            purple: '#5B2168',
+                            lavender: '#9B6BB3',
+                            blush: '#FDF4F9',
+                            lilac: '#F5EFF9',
+                            slate: '#F8F9FA',
+                            dark: '#221426'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+                    },
+                    boxShadow: {
+                        'luxury': '0 20px 50px -15px rgba(166, 17, 101, 0.12)',
+                        'card': '0 10px 30px -10px rgba(91, 33, 104, 0.08)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Three.js Import Map for Hero Ambient Particle Swarm -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+            "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #221426;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+        #hero-canvas-container {
+            position: absolute;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            opacity: 0.72;
+        }
+        #hero-canvas-container canvas {
+            width: 100% !important;
+            height: 100% !important;
+            display: block;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+        .brand-gradient {
+            background: linear-gradient(135deg, #A61165 0%, #D81B7A 55%, #7E2A8B 100%);
+        }
+        .soft-bg-gradient {
+            background: linear-gradient(180deg, #FDF4F9 0%, #F5EFF9 50%, #FFFFFF 100%);
+        }
+        .service-card {
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 22px 45px -12px rgba(166, 17, 101, 0.16);
+            border-color: rgba(216, 27, 122, 0.35);
+        }
+        .fade-up {
+            opacity: 0;
+            transform: translateY(22px);
+            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+        }
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FDF4F9; }
+        ::-webkit-scrollbar-thumb { background: #C06C9B; border-radius: 999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #A61165; }
+    </style>
+</head>
+<body class="antialiased selection:bg-gynae-pink selection:text-white">
+
+    <!-- Emergency Top Strip -->
+    <div class="bg-gynae-dark text-white text-xs py-2 px-4 border-b border-gynae-purple/40">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+            <p class="text-white/90">
+                <span class="inline-block w-2 h-2 rounded-full bg-gynae-rose mr-1.5 animate-pulse"></span>
+                <strong>Medical Notice:</strong> Website &amp; WhatsApp are for enquiries only. For urgent obstetric/gynaecological emergencies, call
+                <a href="tel:+27645585379" class="underline font-semibold text-pink-300 hover:text-white">+27 64 558 5379</a> or visit your nearest emergency unit immediately.
+            </p>
+            <div class="hidden md:flex items-center gap-4 text-white/85 shrink-0">
+                <a href="mailto:info@gynaefied.co.za" class="hover:text-pink-300 transition">info@gynaefied.co.za</a>
+                <span>•</span>
+                <a href="https://wa.me/27712003933" target="_blank" rel="noopener" class="text-emerald-300 font-medium hover:underline">WhatsApp: +27 71 200 3933</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-40 glass-nav border-b border-pink-100/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none" aria-label="Gynaefied Home">
+                    <div id="header-logo-wrapper" class="flex items-center gap-3">
+                        <!-- Custom Image Slot (Loads logo.jpg if uploaded to root or via Admin Panel) -->
+                        <img id="nav-custom-logo" src="logo.jpg" alt="Gynaefied Logo" class="hidden h-14 w-auto object-contain rounded-lg" onload="this.classList.remove('hidden'); document.getElementById('nav-svg-logo').classList.add('hidden');" onerror="this.remove();">
+                        
+                        <!-- Authentic Gynaefied Vector Recreation -->
+                        <div id="nav-svg-logo" class="flex items-center gap-2.5">
+                            <svg class="w-12 h-12 shrink-0" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Gynaefied Emblem">
+                                <!-- Dotted Concentric Halo -->
+                                <circle cx="60" cy="56" r="48" stroke="#9B6BB3" stroke-width="2.5" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>
+                                <circle cx="60" cy="56" r="41" stroke="#A61165" stroke-width="2.2" stroke-dasharray="1.5 5" stroke-linecap="round"/>
+                                <circle cx="60" cy="56" r="34" stroke="#D81B7A" stroke-width="1.8" stroke-dasharray="1.5 4.8" stroke-linecap="round"/>
+                                <!-- Expectant Woman Silhouette -->
+                                <path d="M56 27C62 27 67 31 67 37C67 41 64 44 62 46C65 49 69 54 69 61C69 67 66 71 66 76C66 82 70 87 70 92C70 96 66 99 60 99C53 99 49 94 49 88C49 82 53 78 53 72C53 66 47 62 47 54C47 47 52 43 53 39C50 38 48 35 49 31C50 28 53 27 56 27Z" stroke="#D81B7A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <!-- Tulip / Floral Motif -->
+                                <path d="M56 89C56 83 60 79 62 79C64 79 66 83 65 89C64 93 61 95 60 95C59 95 56 93 56 89Z" fill="#A61165"/>
+                            </svg>
+                            <div class="flex flex-col leading-none">
+                                <span class="font-sans font-bold text-2xl tracking-tight text-gynae-magenta">Gynae<span class="text-gynae-pink">fied</span></span>
+                                <span class="text-[9.5px] font-semibold tracking-[0.14em] text-gynae-purple uppercase mt-1">Innovative Approach to Women's Health</span>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-gray-700" aria-label="Primary Navigation">
+                    <a href="#home" class="hover:text-gynae-magenta transition py-2">Home</a>
+                    <a href="#about" class="hover:text-gynae-magenta transition py-2">About Us</a>
+                    <a href="#services" class="hover:text-gynae-magenta transition py-2">Our Services</a>
+                    <a href="#locations" class="hover:text-gynae-magenta transition py-2">Our Locations</a>
+                    <a href="#doctor" class="hover:text-gynae-magenta transition py-2">Meet the Doctor</a>
+                    <a href="#contact" class="hover:text-gynae-magenta transition py-2">Contact</a>
+                </nav>
+
+                <!-- Desktop CTA -->
+                <div class="hidden lg:flex items-center gap-3">
+                    <a href="https://wa.me/27712003933?text=Hello%20Gynaefied%2C%20I%20would%20like%20to%20enquire%20about%20an%20appointment." target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full text-xs font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200 hover:bg-emerald-100 transition">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        WhatsApp
+                    </a>
+                    <a href="#booking" class="brand-gradient text-white text-xs font-semibold px-5 py-2.5 rounded-full shadow-md hover:opacity-95 transition">
+                        Book Appointment
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" class="lg:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-gynae-purple hover:bg-gynae-blush focus:outline-none" aria-label="Open Navigation Menu" aria-expanded="false">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-pink-100 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+            <a href="#home" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-gynae-blush hover:text-gynae-magenta">Home</a>
+            <a href="#about" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-gynae-blush hover:text-gynae-magenta">About Us</a>
+            <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-gynae-blush hover:text-gynae-magenta">Our Services</a>
+            <a href="#locations" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-gynae-blush hover:text-gynae-magenta">Our Locations</a>
+            <a href="#doctor" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-gynae-blush hover:text-gynae-magenta">Meet the Doctor</a>
+            <a href="#patient-experience" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-gynae-blush hover:text-gynae-magenta">Patient Guide &amp; FAQs</a>
+            <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-gray-800 hover:bg-gynae-blush hover:text-gynae-magenta">Contact</a>
+            <div class="pt-3 grid grid-cols-2 gap-3">
+                <a href="#booking" class="mobile-nav-link text-center brand-gradient text-white font-semibold py-3 rounded-xl text-sm shadow">Book Appointment</a>
+                <a href="https://wa.me/27712003933?text=Hello%20Gynaefied%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" class="text-center bg-emerald-600 text-white font-semibold py-3 rounded-xl text-sm shadow">WhatsApp Us</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="relative overflow-hidden soft-bg-gradient pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-pink-100">
+        <!-- Three.js Ambient Particle Swarm Background -->
+        <div id="hero-canvas-container" aria-hidden="true"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Copy -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/90 border border-pink-200 shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-gynae-pink"></span>
+                        <span class="text-xs font-semibold tracking-wider uppercase text-gynae-purple">Specialist Obstetrics &amp; Gynaecology</span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gynae-dark leading-[1.12]">
+                        Your Health. <br class="hidden sm:inline">
+                        <span class="text-gynae-magenta">Your Journey.</span> <br class="hidden sm:inline">
+                        <span class="text-gynae-purple">Our Priority.</span>
+                    </h1>
+
+                    <p class="text-lg sm:text-xl text-gray-700 max-w-2xl leading-relaxed font-normal">
+                        Compassionate, professional and personalised women's healthcare at every stage of life. Led by <strong>Dr Sekhaolelo NJT</strong> across Mokopane, Modimolle, Lephalale and Thabazimbi.
+                    </p>
+
+                    <!-- Prominent Action Buttons -->
+                    <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3.5 pt-2">
+                        <a href="#booking" class="brand-gradient text-white font-semibold px-7 py-4 rounded-full shadow-luxury hover:opacity-95 transition text-center inline-flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                            Book an Appointment
+                        </a>
+                        <a href="https://wa.me/27712003933?text=Hello%20Gynaefied%2C%20I%20would%20like%20to%20enquire%20about%20a%20consultation." target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-7 py-4 rounded-full shadow-md transition text-center inline-flex items-center justify-center gap-2 text-sm sm:text-base">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                            WhatsApp Us
+                        </a>
+                        <a href="#services" class="bg-white/95 hover:bg-gynae-blush text-gynae-magenta border border-pink-200 font-semibold px-7 py-4 rounded-full transition text-center inline-flex items-center justify-center gap-2 text-sm sm:text-base">
+                            Explore Our Services
+                        </a>
+                    </div>
+
+                    <!-- Trust Strip -->
+                    <div class="grid grid-cols-3 gap-4 pt-4 border-t border-pink-200/70 max-w-xl">
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-gray-500">Practice Reg.</p>
+                            <p class="font-semibold text-gynae-purple text-sm sm:text-base">1187899</p>
+                        </div>
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-gray-500">4 Locations</p>
+                            <p class="font-semibold text-gynae-purple text-sm sm:text-base">Limpopo Region</p>
+                        </div>
+                        <div>
+                            <p class="text-xs uppercase tracking-wider text-gray-500">Patient Care</p>
+                            <p class="font-semibold text-gynae-purple text-sm sm:text-base">Private &amp; Confidential</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Hero Portrait Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-md">
+                        <div class="absolute -inset-3 rounded-[2rem] brand-gradient opacity-15 blur-xl"></div>
+                        <div class="relative bg-white p-3 rounded-[2rem] shadow-luxury border border-pink-100">
+                            <div class="aspect-[4/5] rounded-[1.5rem] overflow-hidden bg-gynae-blush relative">
+                                <img id="hero-portrait-img"
+                                     src="hero.jpg"
+                                     data-fallback="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=85"
+                                     onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
+                                     alt="Gynaefied Women's Healthcare Specialist"
+                                     class="w-full h-full object-cover object-top">
+                                <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-gynae-dark/85 via-gynae-dark/40 to-transparent p-6 text-white">
+                                    <p class="text-xs uppercase tracking-widest text-pink-200 font-semibold">Gynaefied Practice</p>
+                                    <p class="font-serif text-2xl font-semibold mt-0.5">Dr Sekhaolelo NJT</p>
+                                    <p class="text-xs text-white/85">Obstetrician &amp; Gynaecologist • Reg: 1187899</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT GYNAEFIED & MEET THE DOCTOR -->
+    <section id="about" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+            <!-- Welcoming Introduction -->
+            <div class="grid lg:grid-cols-12 gap-12 items-center fade-up">
+                <div class="lg:col-span-6 space-y-5">
+                    <span class="text-xs font-bold uppercase tracking-[0.18em] text-gynae-pink">About Gynaefied</span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gynae-dark leading-tight">
+                        An Innovative Approach to Women's Health &amp; Maternity Care
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed text-base sm:text-lg">
+                        <strong>GYNAEFIED</strong> is a dedicated private obstetrics and gynaecology practice committed to delivering respectful, confidential, and evidence-based medical care for women across every life stage—from adolescence and reproductive planning through pregnancy, delivery, and menopause.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed">
+                        We believe every woman deserves to feel heard, informed, and supported in a calm, dignified clinical environment. With consulting rooms across <strong>Mokopane, Modimolle, Lephalale, and Thabazimbi</strong>, we bring accessible specialist care closer to you and your family.
+                    </p>
+
+                    <div class="grid sm:grid-cols-2 gap-4 pt-3">
+                        <div class="p-4 rounded-2xl bg-gynae-blush border border-pink-100">
+                            <h3 class="font-serif text-xl font-bold text-gynae-magenta">Strict Confidentiality</h3>
+                            <p class="text-sm text-gray-600 mt-1">Discreet consultations and rigorous protection of your personal medical records.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-gynae-lilac border border-purple-100">
+                            <h3 class="font-serif text-xl font-bold text-gynae-purple">Personalised Care</h3>
+                            <p class="text-sm text-gray-600 mt-1">Individualised clinical assessments tailored to your reproductive and maternal health goals.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Team / Practice Gallery Showcase (Supports uploaded genuine photos) -->
+                <div class="lg:col-span-6">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-4">
+                            <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-blush">
+                                <img id="gallery-img-1"
+                                     src="team.jpg"
+                                     data-fallback="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=700&q=80"
+                                     onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
+                                     alt="Gynaefied Care Team"
+                                     class="w-full h-full object-cover object-top">
+                            </div>
+                        </div>
+                        <div class="space-y-4 pt-6">
+                            <div class="rounded-2xl overflow-hidden shadow-card border border-pink-100 aspect-[3/4] bg-gynae-lilac">
+                                <img id="gallery-img-2"
+                                     src="gallery1.jpg"
+                                     data-fallback="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=700&q=80"
+                                     onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
+                                     alt="Maternal & Women's Wellness"
+                                     class="w-full h-full object-cover object-top">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Meet the Doctor Profile Card -->
+            <div id="doctor" class="scroll-mt-28 rounded-[2rem] bg-gradient-to-br from-gynae-blush via-white to-gynae-lilac border border-pink-200/70 p-6 sm:p-10 lg:p-12 shadow-luxury fade-up">
+                <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    <div class="lg:col-span-5">
+                        <div class="relative rounded-2xl overflow-hidden shadow-lg border-4 border-white aspect-[4/5] bg-pink-50">
+                            <img id="doctor-profile-img"
+                                 src="doctor.jpg"
+                                 data-fallback="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=800&q=85"
+                                 onerror="if(this.src!==this.dataset.fallback)this.src=this.dataset.fallback;"
+                                 alt="Dr Sekhaolelo NJT – Obstetrician & Gynaecologist"
+                                 class="w-full h-full object-cover object-top">
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-5">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gynae-magenta/10 text-gynae-magenta text-xs font-bold uppercase tracking-wider">
+                            Meet the Doctor
+                        </div>
+                        <div>
+                            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gynae-dark">Dr Sekhaolelo NJT</h2>
+                            <p class="text-lg sm:text-xl font-medium text-gynae-pink mt-1">Obstetrician &amp; Gynaecologist</p>
+                        </div>
+
+                        <div class="inline-flex flex-wrap items-center gap-2 bg-white px-4 py-2.5 rounded-xl border border-pink-200 shadow-sm">
+                            <svg class="w-5 h-5 text-gynae-magenta" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+                            <span class="text-sm font-semibold text-gray-800">Professional Registration Number: <span class="text-gynae-magenta font-bold">1187899</span></span>
+                        </div>
+
+                        <div id="doctor-bio-display" class="space-y-3 text-gray-700 leading-relaxed">
+                            <p>
+                                Dr Sekhaolelo NJT leads <strong>GYNAEFIED – Innovative Approach to Women's Health</strong>, providing dedicated specialist obstetric and gynaecological consultations, antenatal care, reproductive health support, and surgical deliveries across four practices in Limpopo.
+                            </p>
+                            <p>
+                                Focused on patient dignity, clear communication, and clinical excellence, Dr Sekhaolelo partners with each patient to support informed healthcare decisions in a safe and compassionate setting.
+                            </p>
+                        </div>
+
+                        <!-- Official Practice Qualifications / Scope Block -->
+                        <div class="bg-white/90 rounded-2xl p-5 border border-purple-100">
+                            <h3 class="font-serif text-lg font-bold text-gynae-purple mb-2">Clinical Registration &amp; Practice Scope</h3>
+                            <ul id="doctor-qualifications-list" class="text-sm text-gray-600 space-y-1.5">
+                                <li class="flex items-start gap-2">
+                                    <span class="text-gynae-pink font-bold">•</span>
+                                    <span>Registered Specialist Obstetrician &amp; Gynaecologist (Registration No: 1187899)</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-gynae-pink font-bold">•</span>
+                                    <span>Comprehensive Gynaecological Consultations, Preventive Screenings &amp; Antenatal Care</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <span class="text-gynae-pink font-bold">•</span>
+                                    <span>Consulting in Mokopane, Modimolle, Lephalale &amp; Thabazimbi</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="#booking" class="brand-gradient text-white text-sm font-semibold px-6 py-3 rounded-full shadow hover:opacity-95 transition">
+                                Book Consultation with Dr Sekhaolelo
+                            </a>
+                            <a href="#locations" class="bg-white text-gynae-purple border border-purple-200 text-sm font-semibold px-6 py-3 rounded-full hover:bg-gynae-lilac transition">
+                                View Consulting Locations
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. OUR MEDICAL SERVICES -->
+    <section id="services" class="scroll-mt-24 py-16 lg:py-24 bg-gynae-slate border-y border-pink-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-gynae-pink">Comprehensive Women's Healthcare</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gynae-dark mt-2">Our Medical Services</h2>
+                <p class="text-gray-600 mt-4 leading-relaxed">
+                    Explore our obstetric and gynaecological services below. Select <strong>Learn More</strong> on any service for general educational guidance, or schedule a consultation with Dr Sekhaolelo NJT for personalised medical advice.
+                </p>
+            </div>
+
+            <!-- Services Grid (Populated cleanly by JS with all 11 required services) -->
+            <div id="services-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+            <!-- Medical Disclaimer Banner -->
+            <div class="mt-12 bg-white rounded-2xl p-5 border border-purple-100 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm">
+                <div class="flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-gynae-lilac text-gynae-purple flex items-center justify-center shrink-0 mt-0.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                        <strong>Educational Information Only:</strong> Service descriptions on this website are provided for general patient awareness and do not replace a medical examination or diagnosis. Please consult <strong>Dr Sekhaolelo NJT</strong> for individual clinical advice.
+                    </p>
+                </div>
+                <a href="#booking" class="shrink-0 text-xs font-bold uppercase tracking-wider text-gynae-magenta hover:text-gynae-pink underline">
+                    Schedule Consultation →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. OUR LOCATIONS -->
+    <section id="locations" class="scroll-mt-24 py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-gynae-pink">Four Convenient Practices</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gynae-dark mt-2">Our Locations</h2>
+                <p class="text-gray-600 mt-4">
+                    Gynaefied consults across four locations in Limpopo. Select your preferred branch below to view directions on Google Maps or request a branch-specific appointment.
+                </p>
+            </div>
+
+            <!-- Interactive Branch Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-10" role="tablist" aria-label="Filter Practice Locations">
+                <button type="button" data-branch-filter="all" class="branch-tab active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold brand-gradient text-white shadow-sm transition">All 4 Locations</button>
+                <button type="button" data-branch-filter="Mokopane" class="branch-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Mokopane</button>
+                <button type="button" data-branch-filter="Modimolle" class="branch-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Modimolle</button>
+                <button type="button" data-branch-filter="Lephalale" class="branch-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Lephalale</button>
+                <button type="button" data-branch-filter="Thabazimbi" class="branch-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Thabazimbi</button>
+            </div>
+
+            <!-- Locations Cards Grid -->
+            <div id="locations-grid" class="grid md:grid-cols-2 gap-8">
+                <!-- Location 1: Mokopane -->
+                <article data-branch-card="Mokopane" class="bg-white rounded-3xl border border-pink-100 shadow-card overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-52 w-full bg-gynae-lilac relative">
+                            <iframe title="Gynaefied Mokopane Map" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=59%20Voor%20Street%2C%20Mokopane%2C%200602&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+                        </div>
+                        <div class="p-6 sm:p-7 space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-gynae-blush text-gynae-magenta">Main Practice</span>
+                                <span class="text-xs text-gray-500 font-medium">Limpopo</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gynae-dark">Mokopane</h3>
+                            <p class="text-sm text-gray-700 flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-gynae-pink shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <span>59 Voor Street, Corner Pretorius and Voor Street, Mokopane, 0602</span>
+                            </p>
+                            <div class="text-xs text-gray-600 space-y-1 pt-1 border-t border-gray-100">
+                                <p><strong>Booking &amp; WhatsApp:</strong> <a href="tel:+27712003933" class="text-gynae-magenta hover:underline">+27 71 200 3933</a></p>
+                                <p><strong>Email:</strong> <a href="mailto:info@gynaefied.co.za" class="text-gynae-purple hover:underline">info@gynaefied.co.za</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 sm:px-7 sm:pb-7 flex flex-wrap gap-3">
+                        <a href="https://www.google.com/maps/search/?api=1&query=59+Voor+Street+Corner+Pretorius+and+Voor+Street+Mokopane+0602" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 px-4 rounded-xl border border-purple-200 text-gynae-purple text-xs sm:text-sm font-semibold hover:bg-gynae-lilac transition">
+                            Get Directions
+                        </a>
+                        <button type="button" onclick="selectBranchForBooking('Mokopane')" class="flex-1 text-center py-2.5 px-4 rounded-xl brand-gradient text-white text-xs sm:text-sm font-semibold shadow-sm hover:opacity-95 transition">
+                            Enquire Here
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Location 2: Modimolle -->
+                <article data-branch-card="Modimolle" class="bg-white rounded-3xl border border-pink-100 shadow-card overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-52 w-full bg-gynae-lilac relative">
+                            <iframe title="Gynaefied Modimolle Map" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=95%20Nelson%20Mandela%20Drive%2C%20Modimolle&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+                        </div>
+                        <div class="p-6 sm:p-7 space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-gynae-lilac text-gynae-purple">Consulting Rooms</span>
+                                <span class="text-xs text-gray-500 font-medium">Limpopo</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gynae-dark">Modimolle</h3>
+                            <p class="text-sm text-gray-700 flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-gynae-pink shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <span>95 Nelson Mandela Drive, LK Medical Practice</span>
+                            </p>
+                            <div class="text-xs text-gray-600 space-y-1 pt-1 border-t border-gray-100">
+                                <p><strong>Booking &amp; WhatsApp:</strong> <a href="tel:+27712003933" class="text-gynae-magenta hover:underline">+27 71 200 3933</a></p>
+                                <p><strong>Email:</strong> <a href="mailto:info@gynaefied.co.za" class="text-gynae-purple hover:underline">info@gynaefied.co.za</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 sm:px-7 sm:pb-7 flex flex-wrap gap-3">
+                        <a href="https://www.google.com/maps/search/?api=1&query=95+Nelson+Mandela+Drive+LK+Medical+Practice+Modimolle" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 px-4 rounded-xl border border-purple-200 text-gynae-purple text-xs sm:text-sm font-semibold hover:bg-gynae-lilac transition">
+                            Get Directions
+                        </a>
+                        <button type="button" onclick="selectBranchForBooking('Modimolle')" class="flex-1 text-center py-2.5 px-4 rounded-xl brand-gradient text-white text-xs sm:text-sm font-semibold shadow-sm hover:opacity-95 transition">
+                            Enquire Here
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Location 3: Lephalale -->
+                <article data-branch-card="Lephalale" class="bg-white rounded-3xl border border-pink-100 shadow-card overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-52 w-full bg-gynae-lilac relative">
+                            <iframe title="Gynaefied Lephalale Map" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Lephalale%20MedClinic%2C%20Lephalale&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+                        </div>
+                        <div class="p-6 sm:p-7 space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-gynae-lilac text-gynae-purple">Consulting Rooms</span>
+                                <span class="text-xs text-gray-500 font-medium">Limpopo</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gynae-dark">Lephalale</h3>
+                            <p class="text-sm text-gray-700 flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-gynae-pink shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <span>Lephalale MedClinic</span>
+                            </p>
+                            <div class="text-xs text-gray-600 space-y-1 pt-1 border-t border-gray-100">
+                                <p><strong>Booking &amp; WhatsApp:</strong> <a href="tel:+27712003933" class="text-gynae-magenta hover:underline">+27 71 200 3933</a></p>
+                                <p><strong>Email:</strong> <a href="mailto:info@gynaefied.co.za" class="text-gynae-purple hover:underline">info@gynaefied.co.za</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 sm:px-7 sm:pb-7 flex flex-wrap gap-3">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Lephalale+MedClinic+Lephalale" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 px-4 rounded-xl border border-purple-200 text-gynae-purple text-xs sm:text-sm font-semibold hover:bg-gynae-lilac transition">
+                            Get Directions
+                        </a>
+                        <button type="button" onclick="selectBranchForBooking('Lephalale')" class="flex-1 text-center py-2.5 px-4 rounded-xl brand-gradient text-white text-xs sm:text-sm font-semibold shadow-sm hover:opacity-95 transition">
+                            Enquire Here
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Location 4: Thabazimbi -->
+                <article data-branch-card="Thabazimbi" class="bg-white rounded-3xl border border-pink-100 shadow-card overflow-hidden flex flex-col justify-between">
+                    <div>
+                        <div class="h-52 w-full bg-gynae-lilac relative">
+                            <iframe title="Gynaefied Thabazimbi Map" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Thabazimbi%20MedClinic%2C%20Thabazimbi&t=&z=14&ie=UTF8&iwloc=&output=embed"></iframe>
+                        </div>
+                        <div class="p-6 sm:p-7 space-y-4">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="px-3 py-1 rounded-full text-xs font-bold bg-gynae-lilac text-gynae-purple">Consulting Rooms</span>
+                                <span class="text-xs text-gray-500 font-medium">Limpopo</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gynae-dark">Thabazimbi</h3>
+                            <p class="text-sm text-gray-700 flex items-start gap-2.5">
+                                <svg class="w-5 h-5 text-gynae-pink shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                                <span>Thabazimbi MedClinic</span>
+                            </p>
+                            <div class="text-xs text-gray-600 space-y-1 pt-1 border-t border-gray-100">
+                                <p><strong>Booking &amp; WhatsApp:</strong> <a href="tel:+27712003933" class="text-gynae-magenta hover:underline">+27 71 200 3933</a></p>
+                                <p><strong>Email:</strong> <a href="mailto:info@gynaefied.co.za" class="text-gynae-purple hover:underline">info@gynaefied.co.za</a></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 sm:px-7 sm:pb-7 flex flex-wrap gap-3">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Thabazimbi+MedClinic+Thabazimbi" target="_blank" rel="noopener" class="flex-1 text-center py-2.5 px-4 rounded-xl border border-purple-200 text-gynae-purple text-xs sm:text-sm font-semibold hover:bg-gynae-lilac transition">
+                            Get Directions
+                        </a>
+                        <button type="button" onclick="selectBranchForBooking('Thabazimbi')" class="flex-1 text-center py-2.5 px-4 rounded-xl brand-gradient text-white text-xs sm:text-sm font-semibold shadow-sm hover:opacity-95 transition">
+                            Enquire Here
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. APPOINTMENT BOOKING SYSTEM & 7. CONTACT US -->
+    <section id="booking" class="scroll-mt-24 py-16 lg:py-24 soft-bg-gradient border-t border-pink-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+                
+                <!-- Left Column: Appointment Request Form -->
+                <div class="lg:col-span-7 bg-white rounded-[2rem] p-6 sm:p-10 shadow-luxury border border-pink-100">
+                    <span class="text-xs font-bold uppercase tracking-[0.18em] text-gynae-pink">Appointment Enquiry</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-gynae-dark mt-1">Request an Appointment</h2>
+                    <p class="text-sm text-gray-600 mt-2">
+                        Complete the details below to submit your appointment request. Our practice reception will contact you to confirm your exact consultation time.
+                    </p>
+
+                    <!-- Privacy & Sensitive Data Notice -->
+                    <div class="mt-4 p-3.5 rounded-xl bg-gynae-lilac/80 border border-purple-200/70 text-xs text-gynae-purple flex items-start gap-2.5">
+                        <svg class="w-4 h-4 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+                        <span>To protect your medical privacy, please do not enter detailed clinical symptoms or sensitive medical history here. Your full clinical discussion happens privately with Dr Sekhaolelo NJT.</span>
+                    </div>
+
+                    <form id="appointment-form" class="mt-6 space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="patient-name" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1.5">Full Name *</label>
+                                <input type="text" id="patient-name" name="patientName" required placeholder="e.g. Thandi Mokoena" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gynae-pink focus:ring-2 focus:ring-pink-100 outline-none text-sm transition">
+                            </div>
+                            <div>
+                                <label for="patient-phone" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1.5">Contact / WhatsApp Number *</label>
+                                <input type="tel" id="patient-phone" name="patientPhone" required placeholder="e.g. 071 234 5678" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gynae-pink focus:ring-2 focus:ring-pink-100 outline-none text-sm transition">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="preferred-branch" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1.5">Preferred Branch *</label>
+                                <select id="preferred-branch" name="preferredBranch" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gynae-pink focus:ring-2 focus:ring-pink-100 outline-none text-sm bg-white transition">
+                                    <option value="">Select a Practice Location</option>
+                                    <option value="Mokopane">Mokopane (59 Voor Street)</option>
+                                    <option value="Modimolle">Modimolle (95 Nelson Mandela Dr, LK Medical Practice)</option>
+                                    <option value="Lephalale">Lephalale (Lephalale MedClinic)</option>
+                                    <option value="Thabazimbi">Thabazimbi (Thabazimbi MedClinic)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="preferred-service" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1.5">Preferred Medical Service *</label>
+                                <select id="preferred-service" name="preferredService" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gynae-pink focus:ring-2 focus:ring-pink-100 outline-none text-sm bg-white transition">
+                                    <option value="">Select a Service</option>
+                                    <option value="Contraception">Contraception</option>
+                                    <option value="Menstruation Abnormalities">Menstruation Abnormalities</option>
+                                    <option value="Pap Smears">Pap Smears</option>
+                                    <option value="Pelvic Pain">Pelvic Pain</option>
+                                    <option value="Menopause Management">Menopause Management</option>
+                                    <option value="Antenatal Care">Antenatal Care</option>
+                                    <option value="Infertility Consultations">Infertility Consultations</option>
+                                    <option value="Fibroids">Fibroids</option>
+                                    <option value="Cancer Screening">Cancer Screening</option>
+                                    <option value="Normal Delivery">Normal Delivery</option>
+                                    <option value="Caesarean Delivery">Caesarean Delivery</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label for="preferred-date" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1.5">Preferred Appointment Date *</label>
+                                <input type="date" id="preferred-date" name="preferredDate" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gynae-pink focus:ring-2 focus:ring-pink-100 outline-none text-sm transition">
+                            </div>
+                            <div>
+                                <label for="payment-type" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1.5">Consultation Type (Optional)</label>
+                                <select id="payment-type" name="paymentType" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gynae-pink focus:ring-2 focus:ring-pink-100 outline-none text-sm bg-white transition">
+                                    <option value="Medical Aid">Medical Aid</option>
+                                    <option value="Private / Cash">Private / Self-Funded</option>
+                                    <option value="Unsure / Enquire">Unsure – Please Advise</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-2.5 pt-1">
+                            <input type="checkbox" id="popia-consent" required class="mt-1 rounded border-gray-300 text-gynae-magenta focus:ring-gynae-pink">
+                            <label for="popia-consent" class="text-xs text-gray-600 leading-relaxed">
+                                I consent to Gynaefied contacting me via phone or WhatsApp regarding this appointment enquiry in accordance with the Practice Privacy Policy.
+                            </label>
+                        </div>
+
+                        <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                            <button type="submit" class="flex-1 brand-gradient text-white font-semibold py-3.5 px-6 rounded-xl shadow-md hover:opacity-95 transition text-sm">
+                                Submit Appointment Request
+                            </button>
+                            <button type="button" id="whatsapp-booking-btn" class="flex-1 bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition text-sm inline-flex items-center justify-center gap-2">
+                                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                Book via WhatsApp
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Submission Confirmation Banner (Clearly states PENDING APPROVAL) -->
+                    <div id="booking-confirmation" class="hidden mt-6 p-6 rounded-2xl bg-amber-50 border border-amber-300 space-y-3">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-200/80 text-amber-900">
+                                Status: Request Submitted – Pending Practice Approval
+                            </span>
+                            <span id="booking-ref-code" class="text-xs font-mono font-bold text-gray-600"></span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-gynae-dark">Thank You, <span id="conf-name"></span></h3>
+                        <p id="conf-summary" class="text-sm text-gray-700 leading-relaxed"></p>
+                        <p class="text-xs text-amber-900 bg-white/80 p-3 rounded-xl border border-amber-200">
+                            <strong>Please Note:</strong> Your appointment is <strong>not yet confirmed</strong> until a member of the Gynaefied practice team reviews availability and contacts you directly to approve your booking.
+                        </p>
+                        <div class="pt-1 flex flex-wrap gap-3">
+                            <a id="conf-whatsapp-link" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-700 transition">
+                                Send Request Details via WhatsApp Now
+                            </a>
+                            <button type="button" onclick="resetBookingForm()" class="px-4 py-2.5 rounded-xl bg-white border border-gray-200 text-xs font-semibold text-gray-700 hover:bg-gray-50 transition">
+                                Submit Another Request
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: 7. Contact Us & Emergency Card -->
+                <div id="contact" class="lg:col-span-5 space-y-6 scroll-mt-28">
+                    <div class="bg-white rounded-[2rem] p-6 sm:p-8 shadow-card border border-pink-100 space-y-6">
+                        <div>
+                            <span class="text-xs font-bold uppercase tracking-[0.18em] text-gynae-pink">Get In Touch</span>
+                            <h2 class="text-3xl font-bold text-gynae-dark mt-1">Contact Gynaefied</h2>
+                            <p class="text-sm text-gray-600 mt-1">Reach our reception desk for appointments, medical aid queries, or branch schedules.</p>
+                        </div>
+
+                        <div class="space-y-4">
+                            <!-- WhatsApp & Booking -->
+                            <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
+                                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-emerald-800">WhatsApp &amp; Booking Enquiries</p>
+                                    <a href="tel:+27712003933" class="block text-lg font-bold text-gray-900 hover:text-emerald-700 mt-0.5">+27 71 200 3933</a>
+                                    <a href="https://wa.me/27712003933" target="_blank" rel="noopener" class="inline-block text-xs font-semibold text-emerald-700 underline mt-1">Chat on WhatsApp →</a>
+                                </div>
+                            </div>
+
+                            <!-- Emergency Contact -->
+                            <div class="p-4 rounded-2xl bg-rose-50 border border-rose-200 flex items-start gap-3.5">
+                                <div class="w-10 h-10 rounded-xl bg-rose-600 text-white flex items-center justify-center shrink-0">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+                                </div>
+                                <div>
+                                    <p class="text-xs font-bold uppercase tracking-wider text-rose-800">Emergency Contact</p>
+                                    <a href="tel:+27645585379" class="block text-lg font-bold text-rose-900 hover:underline mt-0.5">+27 64 558 5379</a>
+                                    <p class="text-xs text-rose-700 mt-1">For urgent medical assistance. Do not use website forms or WhatsApp for life-threatening emergencies.</p>
+                                </div>
+                            </div>
+
+                            <!-- Email & Website -->
+                            <div class="p-4 rounded-2xl bg-gynae-blush border border-pink-100 space-y-3">
+                                <div class="flex items-center gap-3">
+                                    <svg class="w-5 h-5 text-gynae-magenta shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                                    <div>
+                                        <p class="text-[11px] uppercase tracking-wider text-gray-500 font-semibold">Official Email</p>
+                                        <a href="mailto:info@gynaefied.co.za" class="text-sm font-bold text-gynae-magenta hover:underline">info@gynaefied.co.za</a>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3 pt-2 border-t border-pink-200/60">
+                                    <svg class="w-5 h-5 text-gynae-purple shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"/></svg>
+                                    <div>
+                                        <p class="text-[11px] uppercase tracking-wider text-gray-500 font-semibold">Official Website</p>
+                                        <a href="https://www.gynaefied.co.za" target="_blank" rel="noopener" class="text-sm font-bold text-gynae-purple hover:underline">www.gynaefied.co.za</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. PATIENT EXPERIENCE (FAQs, Preparation, Antenatal Info, Articles, Notices & Privacy) -->
+    <section id="patient-experience" class="scroll-mt-24 py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12 fade-up">
+                <span class="text-xs font-bold uppercase tracking-[0.18em] text-gynae-pink">Patient Resources &amp; Guidance</span>
+                <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gynae-dark mt-2">Patient Experience &amp; Care Guide</h2>
+                <p class="text-gray-600 mt-4">
+                    Helpful preparation tips, antenatal guidance, answers to common questions, and our commitment to patient privacy.
+                </p>
+            </div>
+
+            <!-- Interactive Patient Resource Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 mb-10" role="tablist" aria-label="Patient Experience Sections">
+                <button type="button" data-resource-tab="faqs" class="resource-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold brand-gradient text-white shadow-sm transition">Frequently Asked Questions</button>
+                <button type="button" data-resource-tab="prep" class="resource-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Patient Preparation</button>
+                <button type="button" data-resource-tab="antenatal" class="resource-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Pregnancy &amp; Antenatal Care</button>
+                <button type="button" data-resource-tab="articles" class="resource-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Women's Health Articles</button>
+                <button type="button" data-resource-tab="notices" class="resource-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gynae-blush text-gynae-magenta border border-pink-200 hover:bg-pink-100 transition">Notices &amp; Privacy</button>
+            </div>
+
+            <!-- Tab Content Containers -->
+            <div class="max-w-4xl mx-auto">
+                <!-- 1. FAQs -->
+                <div id="tab-faqs" class="resource-panel space-y-4">
+                    <details class="group bg-gynae-slate rounded-2xl p-5 border border-pink-100 open:bg-gynae-blush/50 transition" open>
+                        <summary class="font-serif text-xl font-bold text-gynae-dark cursor-pointer flex items-center justify-between list-none">
+                            <span>How do I book an appointment at Gynaefied?</span>
+                            <span class="text-gynae-magenta text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                            You can submit an online appointment request using our booking form above, send a WhatsApp message to <strong>+27 71 200 3933</strong>, or email <strong>info@gynaefied.co.za</strong>. Please note that bookings are only confirmed once our reception team contacts you to approve your date and branch.
+                        </p>
+                    </details>
+
+                    <details class="group bg-gynae-slate rounded-2xl p-5 border border-pink-100 open:bg-gynae-blush/50 transition">
+                        <summary class="font-serif text-xl font-bold text-gynae-dark cursor-pointer flex items-center justify-between list-none">
+                            <span>Which locations does Dr Sekhaolelo NJT consult at?</span>
+                            <span class="text-gynae-magenta text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                            Dr Sekhaolelo consults across four locations in Limpopo: <strong>Mokopane</strong> (59 Voor Street, Corner Pretorius and Voor Street), <strong>Modimolle</strong> (95 Nelson Mandela Drive, LK Medical Practice), <strong>Lephalale</strong> (Lephalale MedClinic), and <strong>Thabazimbi</strong> (Thabazimbi MedClinic).
+                        </p>
+                    </details>
+
+                    <details class="group bg-gynae-slate rounded-2xl p-5 border border-pink-100 open:bg-gynae-blush/50 transition">
+                        <summary class="font-serif text-xl font-bold text-gynae-dark cursor-pointer flex items-center justify-between list-none">
+                            <span>Do I need a referral letter to see a Gynaecologist?</span>
+                            <span class="text-gynae-magenta text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                            Private patients may book directly without a referral letter. However, if you belong to a medical aid scheme, certain plans require a referral from your general practitioner for specialist benefit authorisation—our reception team can advise you when confirming your appointment.
+                        </p>
+                    </details>
+
+                    <details class="group bg-gynae-slate rounded-2xl p-5 border border-pink-100 open:bg-gynae-blush/50 transition">
+                        <summary class="font-serif text-xl font-bold text-gynae-dark cursor-pointer flex items-center justify-between list-none">
+                            <span>When should I schedule my first antenatal visit?</span>
+                            <span class="text-gynae-magenta text-xl group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <p class="text-sm text-gray-600 mt-3 leading-relaxed">
+                            As soon as you receive a positive pregnancy test, we recommend scheduling an early antenatal booking consultation (typically between 6 and 10 weeks of gestation) to confirm dating, assess maternal wellness, and plan your pregnancy care.
+                        </p>
+                    </details>
+                </div>
+
+                <!-- 2. Patient Preparation -->
+                <div id="tab-prep" class="resource-panel hidden bg-gynae-blush/50 rounded-3xl p-6 sm:p-8 border border-pink-100 space-y-5">
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gynae-dark">Preparing for Your Consultation</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed">
+                        Arriving prepared helps ensure a smooth, comfortable, and thorough visit with Dr Sekhaolelo NJT:
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div class="bg-white p-5 rounded-2xl border border-pink-100">
+                            <h4 class="font-semibold text-gynae-magenta text-sm mb-2">1. Identification &amp; Medical Aid</h4>
+                            <p class="text-xs text-gray-600 leading-relaxed">Bring your South African ID or passport, your medical aid membership card (if applicable), and any referral letter from your GP.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-pink-100">
+                            <h4 class="font-semibold text-gynae-magenta text-sm mb-2">2. Previous Medical Records</h4>
+                            <p class="text-xs text-gray-600 leading-relaxed">Bring any recent Pap smear results, ultrasound reports, blood test results, or a list of chronic medications and allergies.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-pink-100">
+                            <h4 class="font-semibold text-gynae-magenta text-sm mb-2">3. Menstrual Cycle Dates</h4>
+                            <p class="text-xs text-gray-600 leading-relaxed">Note the first day of your last menstrual period (LMP) and any recent changes in cycle length, flow, or pelvic symptoms.</p>
+                        </div>
+                        <div class="bg-white p-5 rounded-2xl border border-pink-100">
+                            <h4 class="font-semibold text-gynae-magenta text-sm mb-2">4. Pap Smear Preparation</h4>
+                            <p class="text-xs text-gray-600 leading-relaxed">For optimal Pap smear accuracy, schedule your visit when you are not menstruating and avoid vaginal creams or intercourse for 24–48 hours prior.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Pregnancy & Antenatal Care -->
+                <div id="tab-antenatal" class="resource-panel hidden bg-gynae-lilac/60 rounded-3xl p-6 sm:p-8 border border-purple-100 space-y-5">
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gynae-dark">Pregnancy &amp; Antenatal Care Journey</h3>
+                    <p class="text-sm text-gray-700 leading-relaxed">
+                        Every pregnancy is unique. Our antenatal care programme supports both mother and baby from early confirmation through safe delivery planning:
+                    </p>
+                    <div class="space-y-3">
+                        <div class="bg-white p-4 rounded-2xl border border-purple-100">
+                            <p class="font-bold text-gynae-purple text-sm">First Trimester (Weeks 1 – 12)</p>
+                            <p class="text-xs text-gray-600 mt-1">Pregnancy confirmation, viability ultrasound, baseline maternal blood screenings, folic acid/prenatal nutrition guidance, and estimated due date calculation.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl border border-purple-100">
+                            <p class="font-bold text-gynae-purple text-sm">Second Trimester (Weeks 13 – 27)</p>
+                            <p class="text-xs text-gray-600 mt-1">Foetal anatomy scan assessment, blood pressure and gestational diabetes screening, and monitoring foetal growth and maternal wellbeing.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-2xl border border-purple-100">
+                            <p class="font-bold text-gynae-purple text-sm">Third Trimester &amp; Delivery Planning (Weeks 28 – 40)</p>
+                            <p class="text-xs text-gray-600 mt-1">More frequent check-ups, foetal position and wellbeing checks, and a personalised birth discussion covering Normal Vaginal Delivery or Caesarean Delivery options.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Women's Health Educational Articles -->
+                <div id="tab-articles" class="resource-panel hidden grid sm:grid-cols-2 gap-6">
+                    <article class="bg-white rounded-2xl p-6 border border-pink-100 shadow-card space-y-3">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-gynae-pink">Preventive Screening</span>
+                        <h3 class="font-serif text-2xl font-bold text-gynae-dark">Why Regular Pap Smears &amp; Cervical Screening Matter</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Cervical screening detects cellular changes on the cervix early—often long before symptoms appear—allowing timely, effective medical care and peace of mind.
+                        </p>
+                        <button type="button" onclick="openServiceModal('Pap Smears')" class="text-xs font-bold text-gynae-magenta hover:underline">Read Service Guide →</button>
+                    </article>
+
+                    <article class="bg-white rounded-2xl p-6 border border-pink-100 shadow-card space-y-3">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-gynae-purple">Cycle Health</span>
+                        <h3 class="font-serif text-2xl font-bold text-gynae-dark">Understanding Heavy or Irregular Periods &amp; Fibroids</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Persistent heavy bleeding, severe period pain, or irregular cycles should never simply be endured. A gynaecological evaluation can identify hormonal causes, fibroids, or other treatable conditions.
+                        </p>
+                        <button type="button" onclick="openServiceModal('Menstruation Abnormalities')" class="text-xs font-bold text-gynae-magenta hover:underline">Read Service Guide →</button>
+                    </article>
+
+                    <article class="bg-white rounded-2xl p-6 border border-pink-100 shadow-card space-y-3">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-gynae-pink">Family Planning</span>
+                        <h3 class="font-serif text-2xl font-bold text-gynae-dark">Choosing Contraception That Fits Your Body &amp; Plans</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            From oral contraceptives and injectables to implants and intrauterine devices (IUDs), a tailored consultation helps match your method to your lifestyle and medical profile.
+                        </p>
+                        <button type="button" onclick="openServiceModal('Contraception')" class="text-xs font-bold text-gynae-magenta hover:underline">Read Service Guide →</button>
+                    </article>
+
+                    <article class="bg-white rounded-2xl p-6 border border-pink-100 shadow-card space-y-3">
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-gynae-purple">Midlife Wellness</span>
+                        <h3 class="font-serif text-2xl font-bold text-gynae-dark">Navigating Perimenopause &amp; Menopause with Confidence</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Hot flushes, sleep disturbances, and mood shifts are manageable. Evidence-based menopause care supports your daily comfort, bone strength, and long-term vitality.
+                        </p>
+                        <button type="button" onclick="openServiceModal('Menopause Management')" class="text-xs font-bold text-gynae-magenta hover:underline">Read Service Guide →</button>
+                    </article>
+                </div>
+
+                <!-- 5. Important Patient Notices & Privacy Policy -->
+                <div id="tab-notices" class="resource-panel hidden space-y-5">
+                    <div class="bg-rose-50 border border-rose-200 rounded-2xl p-6">
+                        <h3 class="font-serif text-2xl font-bold text-rose-900">Important Emergency Medical Notice</h3>
+                        <p class="text-sm text-rose-800 mt-2 leading-relaxed">
+                            This website and our WhatsApp booking line (<strong>+27 71 200 3933</strong>) are <strong>not emergency medical services</strong>. If you are experiencing severe abdominal or pelvic pain, heavy vaginal bleeding, reduced foetal movements, severe headaches/blurred vision in pregnancy, or any life-threatening emergency, call our emergency contact on <strong>+27 64 558 5379</strong> or go directly to your nearest hospital emergency room.
+                        </p>
+                    </div>
+
+                    <div class="bg-gynae-slate border border-purple-100 rounded-2xl p-6 space-y-2">
+                        <h3 class="font-serif text-2xl font-bold text-gynae-dark">Privacy, Confidentiality &amp; POPIA Compliance</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            <strong>GYNAEFIED</strong> respects your fundamental right to medical confidentiality and complies with the Protection of Personal Information Act (POPIA) and Health Professions Council of South Africa (HPCSA) ethical guidelines.
+                        </p>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Our online booking enquiry form collects only basic contact and scheduling details so our reception team can arrange your visit. Clinical histories, examination findings, and test results are recorded strictly within secure medical practice records.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer class="bg-gynae-dark text-white pt-16 pb-10 border-t border-gynae-purple">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <!-- Brand Column -->
+                <div class="lg:col-span-4 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <svg class="w-11 h-11 shrink-0" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="60" cy="56" r="48" stroke="#D8B4FE" stroke-width="2.5" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>
+                            <circle cx="60" cy="56" r="41" stroke="#F472B6" stroke-width="2.2" stroke-dasharray="1.5 5" stroke-linecap="round"/>
+                            <path d="M56 27C62 27 67 31 67 37C67 41 64 44 62 46C65 49 69 54 69 61C69 67 66 71 66 76C66 82 70 87 70 92C70 96 66 99 60 99C53 99 49 94 49 88C49 82 53 78 53 72C53 66 47 62 47 54C47 47 52 43 53 39C50 38 48 35 49 31C50 28 53 27 56 27Z" stroke="#F472B6" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M56 89C56 83 60 79 62 79C64 79 66 83 65 89C64 93 61 95 60 95C59 95 56 93 56 89Z" fill="#D81B7A"/>
+                        </svg>
+                        <div>
+                            <p class="font-sans font-bold text-2xl tracking-tight text-white">Gynae<span class="text-gynae-rose">fied</span></p>
+                            <p class="text-[10px] tracking-[0.14em] uppercase text-pink-200">Innovative Approach to Women's Health</p>
+                        </div>
+                    </div>
+                    <p class="text-sm text-white/75 leading-relaxed">
+                        Led by <strong>Dr Sekhaolelo NJT</strong>, Obstetrician &amp; Gynaecologist (Professional Registration Number: 1187899). Dedicated to compassionate, private women's healthcare.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="lg:col-span-2 space-y-3">
+                    <h3 class="font-serif text-lg font-bold text-pink-200">Quick Links</h3>
+                    <ul class="space-y-2 text-sm text-white/75">
+                        <li><a href="#home" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#services" class="hover:text-white transition">Our Services</a></li>
+                        <li><a href="#locations" class="hover:text-white transition">Our Locations</a></li>
+                        <li><a href="#doctor" class="hover:text-white transition">Meet the Doctor</a></li>
+                        <li><a href="#booking" class="hover:text-white transition">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <!-- Practice Locations -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h3 class="font-serif text-lg font-bold text-pink-200">Our 4 Locations</h3>
+                    <ul class="space-y-2.5 text-xs text-white/75 leading-relaxed">
+                        <li><strong class="text-white">Mokopane:</strong> 59 Voor Street, Corner Pretorius and Voor Street, Mokopane, 0602</li>
+                        <li><strong class="text-white">Modimolle:</strong> 95 Nelson Mandela Drive, LK Medical Practice</li>
+                        <li><strong class="text-white">Lephalale:</strong> Lephalale MedClinic</li>
+                        <li><strong class="text-white">Thabazimbi:</strong> Thabazimbi MedClinic</li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="lg:col-span-3 space-y-3">
+                    <h3 class="font-serif text-lg font-bold text-pink-200">Contact Details</h3>
+                    <ul class="space-y-2 text-xs text-white/80">
+                        <li><strong>WhatsApp &amp; Bookings:</strong> <a href="tel:+27712003933" class="text-emerald-300 hover:underline">+27 71 200 3933</a></li>
+                        <li><strong>Emergency Contact:</strong> <a href="tel:+27645585379" class="text-rose-300 hover:underline">+27 64 558 5379</a></li>
+                        <li><strong>Email:</strong> <a href="mailto:info@gynaefied.co.za" class="hover:underline">info@gynaefied.co.za</a></li>
+                        <li><strong>Website:</strong> <a href="https://www.gynaefied.co.za" target="_blank" rel="noopener" class="hover:underline">www.gynaefied.co.za</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom Legal & Practice Admin Bar -->
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+                <p>&copy; <span id="current-year">2026</span> GYNAEFIED – Innovative Approach to Women's Health. All rights reserved.</p>
+                <div class="flex flex-wrap items-center gap-4">
+                    <button type="button" onclick="openLegalModal('privacy')" class="hover:text-white underline">Privacy Policy</button>
+                    <button type="button" onclick="openLegalModal('terms')" class="hover:text-white underline">Terms &amp; Conditions</button>
+                    <button type="button" onclick="openAdminModal()" class="text-pink-300/80 hover:text-pink-200 underline">Practice Admin</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SERVICE LEARN MORE MODAL -->
+    <div id="service-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-gynae-dark/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="service-modal-title">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-pink-100 relative max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="closeServiceModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gynae-blush text-gynae-magenta flex items-center justify-center hover:bg-pink-100 transition" aria-label="Close modal">
+                ✕
+            </button>
+            <span class="text-xs font-bold uppercase tracking-widest text-gynae-pink">Women's Health Information</span>
+            <h3 id="service-modal-title" class="font-serif text-3xl font-bold text-gynae-dark mt-1"></h3>
+            <div id="service-modal-body" class="mt-4 space-y-3 text-sm text-gray-700 leading-relaxed"></div>
+            <div class="mt-5 p-4 rounded-2xl bg-gynae-lilac/70 border border-purple-100 text-xs text-gynae-purple">
+                <strong>Medical Consultation Note:</strong> Every patient's health needs are individual. Please consult <strong>Dr Sekhaolelo NJT</strong> for a personal assessment and medical advice tailored to you.
+            </div>
+            <div class="mt-6 flex flex-wrap gap-3">
+                <button type="button" id="modal-book-btn" class="flex-1 brand-gradient text-white font-semibold py-3 px-5 rounded-xl text-sm shadow hover:opacity-95 transition">
+                    Book Consultation for This Service
+                </button>
+                <button type="button" onclick="closeServiceModal()" class="py-3 px-5 rounded-xl border border-gray-200 text-sm font-semibold text-gray-700 hover:bg-gray-50 transition">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LEGAL MODAL (Privacy Policy & Terms) -->
+    <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-gynae-dark/70 backdrop-blur-sm" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-pink-100 relative max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="closeLegalModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gynae-blush text-gynae-magenta flex items-center justify-center hover:bg-pink-100 transition" aria-label="Close legal notice">✕</button>
+            <h3 id="legal-modal-title" class="font-serif text-3xl font-bold text-gynae-dark"></h3>
+            <div id="legal-modal-body" class="mt-4 space-y-3 text-sm text-gray-600 leading-relaxed"></div>
+        </div>
+    </div>
+
+    <!-- PRACTICE ADMINISTRATOR PHOTO & PROFILE UPDATER MODAL -->
+    <div id="admin-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-gynae-dark/75 backdrop-blur-sm" role="dialog" aria-modal="true">
+        <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl border border-pink-200 relative max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="closeAdminModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gynae-blush text-gynae-magenta flex items-center justify-center hover:bg-pink-100 transition" aria-label="Close admin panel">✕</button>
+            <span class="text-xs font-bold uppercase tracking-widest text-gynae-pink">Practice Administrator</span>
+            <h3 class="font-serif text-3xl font-bold text-gynae-dark mt-1">Update Practice Photos &amp; Profile</h3>
+            <p class="text-xs text-gray-600 mt-1">
+                Upload genuine practice photographs (logo, Dr Sekhaolelo's portraits, or clinic photos) to preview them live on the website, or place files named <code>logo.jpg</code>, <code>hero.jpg</code>, <code>doctor.jpg</code>, <code>team.jpg</code>, and <code>gallery1.jpg</code> in your website folder.
+            </p>
+
+            <div class="mt-6 grid sm:grid-cols-2 gap-4">
+                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
+                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Official Logo Image</label>
+                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'logo')" class="text-xs w-full">
+                </div>
+                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
+                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Hero Section Portrait</label>
+                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'hero')" class="text-xs w-full">
+                </div>
+                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
+                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Doctor Profile Photograph</label>
+                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'doctor')" class="text-xs w-full">
+                </div>
+                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40">
+                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Practice Team Photo 1</label>
+                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'team')" class="text-xs w-full">
+                </div>
+                <div class="p-4 rounded-2xl border border-pink-100 bg-gynae-blush/40 sm:col-span-2">
+                    <label class="block text-xs font-bold text-gynae-dark mb-1.5">Practice Team / Wellness Photo 2</label>
+                    <input type="file" accept="image/*" onchange="handleAdminImageUpload(event, 'gallery1')" class="text-xs w-full">
+                </div>
+            </div>
+
+            <div class="mt-6 flex flex-wrap justify-between gap-3 pt-4 border-t border-gray-100">
+                <button type="button" onclick="resetAdminMedia()" class="px-4 py-2.5 rounded-xl border border-rose-200 text-rose-700 text-xs font-semibold hover:bg-rose-50 transition">
+                    Reset Uploaded Previews
+                </button>
+                <button type="button" onclick="closeAdminModal()" class="brand-gradient text-white px-6 py-2.5 rounded-xl text-xs font-semibold shadow">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- APPLICATION JAVASCRIPT -->
+    <script>
+        // 1. Complete Medical Services Data (All 11 Required Services)
+        const MEDICAL_SERVICES = [
+            {
+                name: "Contraception",
+                short: "Personalised family planning consultations covering hormonal and non-hormonal contraceptive options.",
+                details: "Choosing the right contraceptive method depends on your health profile, reproductive timeline, and lifestyle. Dr Sekhaolelo NJT provides confidential guidance on oral contraceptives, injectables, subdermal implants, intrauterine devices (IUDs/IUS), and family planning care.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>`
+            },
+            {
+                name: "Menstruation Abnormalities",
+                short: "Evaluation and management of heavy, painful, irregular, or absent menstrual periods.",
+                details: "Changes in menstrual frequency, duration, or flow—such as heavy menstrual bleeding (menorrhagia), severe cramping (dysmenorrhoea), or irregular cycles—warrant professional medical evaluation to identify underlying hormonal or structural causes.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>`
+            },
+            {
+                name: "Pap Smears",
+                short: "Routine cervical screening tests to detect early cellular changes and protect cervical health.",
+                details: "A Pap smear is a quick, gentle preventive screening procedure that collects cells from the cervix to check for early pre-cancerous changes or HPV-related abnormalities. Regular screening is an essential part of preventive women's healthcare.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>`
+            },
+            {
+                name: "Pelvic Pain",
+                short: "Thorough clinical assessment of acute or chronic pelvic discomfort to identify and treat the cause.",
+                details: "Pelvic pain can arise from gynaecological factors such as ovarian cysts, endometriosis, pelvic inflammatory conditions, or fibroids. A careful examination and targeted imaging help establish an accurate diagnosis and appropriate management plan.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>`
+            },
+            {
+                name: "Menopause Management",
+                short: "Supportive clinical care for perimenopause and menopause symptoms, hormone balance, and long-term wellness.",
+                details: "Transitioning through perimenopause and menopause can bring hot flushes, night sweats, sleep changes, and vaginal dryness. We offer individualised lifestyle and medical management options tailored to your health profile.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>`
+            },
+            {
+                name: "Antenatal Care",
+                short: "Comprehensive pregnancy monitoring, maternal wellness checks, and foetal development care.",
+                details: "Our antenatal care programme supports expectant mothers throughout every trimester with regular clinical assessments, ultrasound monitoring, screening tests, and compassionate guidance as you prepare for motherhood.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/>`
+            },
+            {
+                name: "Infertility Consultations",
+                short: "Structured reproductive health assessments and compassionate support for couples trying to conceive.",
+                details: "If you have been trying to conceive without success, an infertility consultation evaluates ovulation, hormone profiles, tubal and uterine health, and partner factors to guide appropriate next steps.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>`
+            },
+            {
+                name: "Fibroids",
+                short: "Diagnosis, ultrasound assessment, and individualised management options for uterine fibroids.",
+                details: "Uterine fibroids are non-cancerous growths of the uterus that can cause heavy periods, pelvic pressure, or fertility concerns. Management ranges from conservative monitoring and medication to surgical options depending on symptoms and fertility goals.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>`
+            },
+            {
+                name: "Cancer Screening",
+                short: "Preventive gynaecological screenings for early detection of cervical, uterine, and ovarian conditions.",
+                details: "Early detection significantly improves outcomes in women's health. Our preventive screening consultations include clinical examinations, Pap smears, and appropriate diagnostic referrals when indicated.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>`
+            },
+            {
+                name: "Normal Delivery",
+                short: "Dedicated obstetric care supporting safe, well-monitored normal vaginal birth.",
+                details: "Where clinically safe for mother and baby, we support normal vaginal delivery with attentive antenatal preparation, continuous clinical care, and clear communication throughout your birthing experience.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>`
+            },
+            {
+                name: "Caesarean Delivery",
+                short: "Safe, planned or medically indicated Caesarean section delivery with comprehensive post-operative care.",
+                details: "When a Caesarean delivery is medically indicated or planned in consultation with you, Dr Sekhaolelo NJT provides thorough pre-operative counselling, skilled surgical care, and attentive postnatal recovery follow-up.",
+                icon: `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>`
+            }
+        ];
+
+        // Render Service Cards
+        const servicesGrid = document.getElementById('services-grid');
+        servicesGrid.innerHTML = MEDICAL_SERVICES.map(svc => `
+            <div class="service-card bg-white rounded-3xl p-6 sm:p-7 border border-pink-100/90 shadow-card flex flex-col justify-between">
+                <div>
+                    <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-gynae-blush to-gynae-lilac border border-pink-200/70 text-gynae-magenta flex items-center justify-center mb-5">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">${svc.icon}</svg>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-gynae-dark">${svc.name}</h3>
+                    <p class="text-sm text-gray-600 mt-2.5 leading-relaxed">${svc.short}</p>
+                </div>
+                <div class="pt-5 mt-5 border-t border-gray-100 flex items-center justify-between">
+                    <button type="button" onclick="openServiceModal('${svc.name.replace(/'/g, "\\'")}')" class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-gynae-magenta hover:text-gynae-pink transition">
+                        Learn More
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                    </button>
+                    <button type="button" onclick="selectServiceForBooking('${svc.name.replace(/'/g, "\\'")}')" class="text-xs font-medium text-gynae-purple hover:underline">
+                        Book →
+                    </button>
+                </div>
+            </div>
+        `).join('');
+
+        // Service Learn More Modal Logic
+        let activeModalService = '';
+        function openServiceModal(serviceName) {
+            const service = MEDICAL_SERVICES.find(s => s.name === serviceName);
+            if (!service) return;
+            activeModalService = service.name;
+            document.getElementById('service-modal-title').textContent = service.name;
+            document.getElementById('service-modal-body').innerHTML = `<p>${service.details}</p>`;
+            const modal = document.getElementById('service-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeServiceModal() {
+            const modal = document.getElementById('service-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        document.getElementById('modal-book-btn').addEventListener('click', () => {
+            closeServiceModal();
+            selectServiceForBooking(activeModalService);
+        });
+
+        // Pre-fill Booking Form Helpers
+        function selectServiceForBooking(serviceName) {
+            const select = document.getElementById('preferred-service');
+            select.value = serviceName;
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function selectBranchForBooking(branchName) {
+            const select = document.getElementById('preferred-branch');
+            select.value = branchName;
+            document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Branch Filter Tabs
+        document.querySelectorAll('.branch-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.branch-tab').forEach(t => {
+                    t.classList.remove('brand-gradient', 'text-white', 'shadow-sm');
+                    t.classList.add('bg-gynae-blush', 'text-gynae-magenta', 'border', 'border-pink-200');
+                });
+                tab.classList.add('brand-gradient', 'text-white', 'shadow-sm');
+                tab.classList.remove('bg-gynae-blush', 'text-gynae-magenta', 'border', 'border-pink-200');
+
+                const filter = tab.dataset.branchFilter;
+                document.querySelectorAll('[data-branch-card]').forEach(card => {
+                    if (filter === 'all' || card.dataset.branchCard === filter) {
+                        card.classList.remove('hidden');
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        // Patient Experience Resource Tabs
+        document.querySelectorAll('.resource-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                document.querySelectorAll('.resource-tab').forEach(t => {
+                    t.classList.remove('brand-gradient', 'text-white', 'shadow-sm');
+                    t.classList.add('bg-gynae-blush', 'text-gynae-magenta', 'border', 'border-pink-200');
+                });
+                tab.classList.add('brand-gradient', 'text-white', 'shadow-sm');
+                tab.classList.remove('bg-gynae-blush', 'text-gynae-magenta', 'border', 'border-pink-200');
+
+                const targetId = 'tab-' + tab.dataset.resourceTab;
+                document.querySelectorAll('.resource-panel').forEach(panel => {
+                    panel.classList.toggle('hidden', panel.id !== targetId);
+                });
+            });
+        });
+
+        // Set Minimum Booking Date to Today
+        const dateInput = document.getElementById('preferred-date');
+        if (dateInput) {
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+        }
+
+        // Appointment Form Submission (Pending Practice Approval State)
+        const appointmentForm = document.getElementById('appointment-form');
+        appointmentForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('patient-name').value.trim();
+            const phone = document.getElementById('patient-phone').value.trim();
+            const branch = document.getElementById('preferred-branch').value;
+            const service = document.getElementById('preferred-service').value;
+            const date = document.getElementById('preferred-date').value;
+            const payment = document.getElementById('payment-type').value;
+
+            const refCode = 'GYN-' + Math.floor(100000 + Math.random() * 900000);
+            document.getElementById('booking-ref-code').textContent = 'Ref: ' + refCode;
+            document.getElementById('conf-name').textContent = name;
+            document.getElementById('conf-summary').innerHTML = `
+                We have recorded your appointment request for <strong>${service}</strong> at our <strong>${branch}</strong> branch on <strong>${date}</strong> (${payment}). Our team will reach you on <strong>${phone}</strong> once reviewed.
+            `;
+
+            const waMessage = encodeURIComponent(
+                `Hello Gynaefied, I submitted an appointment request (${refCode}):\n` +
+                `• Name: ${name}\n` +
+                `• Contact: ${phone}\n` +
+                `• Branch: ${branch}\n` +
+                `• Service: ${service}\n` +
+                `• Preferred Date: ${date}\n` +
+                `Please let me know once approved.`
+            );
+            document.getElementById('conf-whatsapp-link').href = `https://wa.me/27712003933?text=${waMessage}`;
+
+            appointmentForm.classList.add('hidden');
+            document.getElementById('booking-confirmation').classList.remove('hidden');
+        });
+
+        // Direct WhatsApp Booking Button from Form
+        document.getElementById('whatsapp-booking-btn').addEventListener('click', () => {
+            const name = document.getElementById('patient-name').value.trim() || 'Patient';
+            const branch = document.getElementById('preferred-branch').value || 'Not yet selected';
+            const service = document.getElementById('preferred-service').value || 'Consultation';
+            const date = document.getElementById('preferred-date').value || 'Flexible';
+
+            const waText = encodeURIComponent(
+                `Hello Gynaefied, I would like to request an appointment:\n` +
+                `• Name: ${name}\n` +
+                `• Preferred Branch: ${branch}\n` +
+                `• Service: ${service}\n` +
+                `• Preferred Date: ${date}`
+            );
+            window.open(`https://wa.me/27712003933?text=${waText}`, '_blank', 'noopener');
+        });
+
+        function resetBookingForm() {
+            appointmentForm.reset();
+            document.getElementById('booking-confirmation').classList.add('hidden');
+            appointmentForm.classList.remove('hidden');
+        }
+
+        // Legal Modal (Privacy Policy & Terms)
+        function openLegalModal(type) {
+            const titleEl = document.getElementById('legal-modal-title');
+            const bodyEl = document.getElementById('legal-modal-body');
+            if (type === 'privacy') {
+                titleEl.textContent = 'Privacy & Confidentiality Policy';
+                bodyEl.innerHTML = `
+                    <p><strong>GYNAEFIED – Innovative Approach to Women's Health</strong> (Dr Sekhaolelo NJT, Reg: 1187899) safeguards all patient personal information in strict alignment with the Protection of Personal Information Act (POPIA) and medical confidentiality standards.</p>
+                    <p>Information submitted via our website appointment enquiry form is used solely to schedule and coordinate your consultation. We never sell, rent, or disclose patient information to unauthorised third parties.</p>
+                `;
+            } else {
+                titleEl.textContent = 'Terms & Conditions of Use';
+                bodyEl.innerHTML = `
+                    <p>The content on <strong>www.gynaefied.co.za</strong> is provided for general patient education and practice information only. It does not constitute a medical diagnosis, treatment plan, or doctor-patient consultation.</p>
+                    <p>Submitting an online appointment request does not guarantee an appointment until confirmed by Gynaefied reception staff. In a medical emergency, contact <strong>+27 64 558 5379</strong> or seek immediate hospital emergency care.</p>
+                `;
+            }
+            const modal = document.getElementById('legal-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeLegalModal() {
+            const modal = document.getElementById('legal-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Practice Admin Photo Uploader (Persists in localStorage for easy updates)
+        function openAdminModal() {
+            const modal = document.getElementById('admin-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+        function closeAdminModal() {
+            const modal = document.getElementById('admin-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function applySavedAdminImages() {
+            const map = {
+                logo: () => {
+                    const data = localStorage.getItem('gynae_img_logo');
+                    if (data) {
+                        const wrapper = document.getElementById('header-logo-wrapper');
+                        wrapper.innerHTML = `<img src="${data}" alt="Gynaefied Logo" class="h-14 w-auto object-contain rounded-lg">`;
+                    }
+                },
+                hero: () => {
+                    const data = localStorage.getItem('gynae_img_hero');
+                    if (data) document.getElementById('hero-portrait-img').src = data;
+                },
+                doctor: () => {
+                    const data = localStorage.getItem('gynae_img_doctor');
+                    if (data) document.getElementById('doctor-profile-img').src = data;
+                },
+                team: () => {
+                    const data = localStorage.getItem('gynae_img_team');
+                    if (data) document.getElementById('gallery-img-1').src = data;
+                },
+                gallery1: () => {
+                    const data = localStorage.getItem('gynae_img_gallery1');
+                    if (data) document.getElementById('gallery-img-2').src = data;
+                }
+            };
+            Object.values(map).forEach(fn => fn());
+        }
+
+        function handleAdminImageUpload(event, slot) {
+            const file = event.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    localStorage.setItem('gynae_img_' + slot, e.target.result);
+                } catch (err) {
+                    console.warn('Storage quota exceeded; applying live session preview only.');
+                }
+                if (slot === 'logo') {
+                    document.getElementById('header-logo-wrapper').innerHTML = `<img src="${e.target.result}" alt="Gynaefied Logo" class="h-14 w-auto object-contain rounded-lg">`;
+                } else if (slot === 'hero') {
+                    document.getElementById('hero-portrait-img').src = e.target.result;
+                } else if (slot === 'doctor') {
+                    document.getElementById('doctor-profile-img').src = e.target.result;
+                } else if (slot === 'team') {
+                    document.getElementById('gallery-img-1').src = e.target.result;
+                } else if (slot === 'gallery1') {
+                    document.getElementById('gallery-img-2').src = e.target.result;
+                }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resetAdminMedia() {
+            ['logo', 'hero', 'doctor', 'team', 'gallery1'].forEach(k => localStorage.removeItem('gynae_img_' + k));
+            location.reload();
+        }
+        applySavedAdminImages();
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        // Subtle Scroll Fade-Up Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+        // Close modals on Escape key
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeServiceModal();
+                closeLegalModal();
+                closeAdminModal();
+            }
+        });
+    </script>
+
+    <!-- THREE.JS PARTICLE SWARM HERO ANIMATION (Adapted to Gynaefied Magenta & Lavender Palette) -->
+    <script type="module">
+        import * as THREE from 'three';
+        import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+        import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+        import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+        import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+        import { GPUComputationRenderer } from 'three/addons/misc/GPUComputationRenderer.js';
+
+        const container = document.getElementById('hero-canvas-container');
+        if (container) {
+            try {
+                const COUNT = window.innerWidth < 768 ? 4500 : 9000;
+                const SPEED_MULT = 0.45;
+                const AUTO_SPIN = true;
+                const STIFFNESS = 1.6;
+                const DAMPING = 0.08;
+
+                const scene = new THREE.Scene();
+                const camera = new THREE.PerspectiveCamera(60, container.clientWidth / container.clientHeight, 0.1, 2000);
+                camera.position.set(0, 0, 105);
+
+                const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
+                renderer.setSize(container.clientWidth, container.clientHeight);
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+                renderer.setClearColor(0x000000, 0);
+                container.appendChild(renderer.domElement);
+
+                const controls = new OrbitControls(camera, renderer.domElement);
+                controls.enableDamping = true;
+                controls.enableZoom = false;
+                controls.enablePan = false;
+                controls.autoRotate = AUTO_SPIN;
+                controls.autoRotateSpeed = 0.85;
+
+                const dummy = new THREE.Object3D();
+                const color = new THREE.Color();
+                const target = new THREE.Vector3();
+
+                const geometry = new THREE.TetrahedronGeometry(0.24).clone();
+                const W = Math.ceil(Math.sqrt(COUNT));
+                const H = W;
+                const references = new Float32Array(COUNT * 2);
+                for (let i = 0; i < COUNT; i++) {
+                    references[i * 2] = ((i % W) + 0.5) / W;
+                    references[i * 2 + 1] = (Math.floor(i / W) + 0.5) / H;
+                }
+                geometry.setAttribute('reference', new THREE.InstancedBufferAttribute(references, 2));
+
+                const material = new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.42 });
+                material.onBeforeCompile = (shader) => {
+                    shader.uniforms.texturePosition = { value: null };
+                    material.userData.shader = shader;
+                    shader.vertexShader = `
+                        attribute vec2 reference;
+                        uniform sampler2D texturePosition;
+                    ` + shader.vertexShader;
+                    shader.vertexShader = shader.vertexShader.replace(
+                        '#include <project_vertex>',
+                        `
+                        vec4 mvPosition = vec4( transformed, 1.0 );
+                        #ifdef USE_INSTANCING
+                            mat4 m = instanceMatrix;
+                            m[3] = vec4(0.0, 0.0, 0.0, 1.0);
+                            mvPosition = m * mvPosition;
+                            mvPosition.xyz += texture2D(texturePosition, reference).xyz;
+                        #endif
+                        mvPosition = modelViewMatrix * mvPosition;
+                        gl_Position = projectionMatrix * mvPosition;
+                        `
+                    );
+                };
+
+                const instancedMesh = new THREE.InstancedMesh(geometry, material, COUNT);
+                instancedMesh.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+                scene.add(instancedMesh);
+
+                const brandPalette = [0xA61165, 0xD81B7A, 0x9B6BB3, 0xC084FC, 0xF472B6];
+                const positions = [];
+                const targets = [];
+                for (let i = 0; i < COUNT; i++) {
+                    const p = new THREE.Vector3((Math.random() - 0.5) * 90, (Math.random() - 0.5) * 90, (Math.random() - 0.5) * 90);
+                    positions.push(p.clone());
+                    targets.push(p.clone());
+                    instancedMesh.setColorAt(i, color.setHex(brandPalette[i % brandPalette.length]));
+                }
+
+                const gpuCompute = new GPUComputationRenderer(W, H, renderer);
+                const dtPosition = gpuCompute.createTexture();
+                const dtVelocity = gpuCompute.createTexture();
+                const targetTex = new THREE.DataTexture(new Float32Array(W * H * 4), W, H, THREE.RGBAFormat, THREE.FloatType);
+
+                const posArray = dtPosition.image.data;
+                for (let i = 0; i < W * H; i++) {
+                    const idx = i * 4;
+                    posArray[idx] = (Math.random() - 0.5) * 90;
+                    posArray[idx + 1] = (Math.random() - 0.5) * 90;
+                    posArray[idx + 2] = (Math.random() - 0.5) * 90;
+                    posArray[idx + 3] = 1.0;
+                }
+
+                const posShader = `
+                    void main() {
+                        vec2 uv = gl_FragCoord.xy / resolution.xy;
+                        vec3 pos = texture2D(texturePosition, uv).xyz;
+                        vec3 vel = texture2D(textureVelocity, uv).xyz;
+                        pos += vel * 0.016;
+                        gl_FragColor = vec4(pos, 1.0);
+                    }
+                `;
+
+                const velShader = `
+                    uniform float uDeltaTime;
+                    uniform float uStiffness;
+                    uniform float uDamping;
+                    uniform sampler2D textureTarget;
+                    void main() {
+                        vec2 uv = gl_FragCoord.xy / resolution.xy;
+                        vec3 pos = texture2D(texturePosition, uv).xyz;
+                        vec3 vel = texture2D(textureVelocity, uv).xyz;
+                        vec3 target = texture2D(textureTarget, uv).xyz;
+                        vec3 force = -uStiffness * (pos - target);
+                        vel += force * uDeltaTime;
+                        vel *= (1.0 - uDamping);
+                        gl_FragColor = vec4(vel, 1.0);
+                    }
+                `;
+
+                const positionVariable = gpuCompute.addVariable("texturePosition", posShader, dtPosition);
+                const velocityVariable = gpuCompute.addVariable("textureVelocity", velShader, dtVelocity);
+                gpuCompute.setVariableDependencies(positionVariable, [positionVariable, velocityVariable]);
+                gpuCompute.setVariableDependencies(velocityVariable, [positionVariable, velocityVariable]);
+
+                const velocityUniforms = velocityVariable.material.uniforms;
+                velocityUniforms.uDeltaTime = { value: 0.016 };
+                velocityUniforms.uStiffness = { value: STIFFNESS };
+                velocityUniforms.uDamping = { value: DAMPING };
+                velocityUniforms.textureTarget = { value: targetTex };
+                gpuCompute.init();
+
+                function updateGPGPUTargets() {
+                    const data = targetTex.image.data;
+                    for (let i = 0; i < W * H; i++) {
+                        const idx = i * 4;
+                        if (i < COUNT) {
+                            data[idx] = targets[i].x;
+                            data[idx + 1] = targets[i].y;
+                            data[idx + 2] = targets[i].z;
+                        } else {
+                            data[idx] = data[idx + 1] = data[idx + 2] = 99999.0;
+                        }
+                        data[idx + 3] = 1.0;
+                    }
+                    targetTex.needsUpdate = true;
+                }
+
+                const clock = new THREE.Clock();
+                function animate() {
+                    requestAnimationFrame(animate);
+                    const delta = Math.min(clock.getDelta(), 0.05);
+                    const time = clock.getElapsedTime() * SPEED_MULT;
+                    controls.update();
+
+                    for (let i = 0; i < COUNT; i++) {
+                        const t = time + i * 0.00045;
+                        target.set(
+                            Math.cos(t * 2.2) * 34 + Math.sin(t * 1.3) * 10,
+                            Math.sin(t * 1.8) * 28,
+                            Math.sin(t * 2.7) * 30
+                        );
+                        targets[i].copy(target);
+                        dummy.position.set(0, 0, 0);
+                        dummy.updateMatrix();
+                        instancedMesh.setMatrixAt(i, dummy.matrix);
+                    }
+
+                    updateGPGPUTargets();
+                    velocityUniforms.uDeltaTime.value = delta;
+                    gpuCompute.compute();
+
+                    const posTexture = gpuCompute.getCurrentRenderTarget(positionVariable).texture;
+                    if (material.userData.shader) {
+                        material.userData.shader.uniforms.texturePosition.value = posTexture;
+                    }
+                    instancedMesh.instanceMatrix.needsUpdate = true;
+                    renderer.render(scene, camera);
+                }
+                animate();
+
+                window.addEventListener('resize', () => {
+                    if (!container) return;
+                    camera.aspect = container.clientWidth / container.clientHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(container.clientWidth, container.clientHeight);
+                });
+            } catch (e) {
+                console.warn('WebGL particle animation fallback active:', e);
+            }
+        }
+    </script>
+</body>
+</html>
+
